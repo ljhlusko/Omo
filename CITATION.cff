@@ -12,4 +12,44 @@ authors:
 version: "1.0.0"
 repository-code: "https://github.com/ljhlusko/Omo"
 url: "https://github.com/ljhlusko/Omo"
-abstract: "R scripts associated with the study of tooth taxonomy in the Omo fossil record."
+abstract: "R scripts and associated analytical input files for the
+  taxonomic analysis of hominin postcanine teeth from the
+  Usno Formation and the Shungura Formation, Lower Omo
+  Valley, Ethiopia. The scripts implement linear discriminant
+  analysis of dental dimensions, hierarchical cluster analysis
+  of dental morphological traits, and hierarchical cluster
+  analysis of two-dimensional occlusal cusp areas.
+  The software is provided to facilitate computational
+  reproducibility and reuse."
+keywords:
+  - R
+  - paleoanthropology
+  - hominin evolution
+  - dental morphology
+  - taxonomy
+  - Omo
+  - linear discriminant analysis
+  - hierarchical cluster analysis
+  - reproducibility
+references:
+  - type: data
+    title: "Postcanine dental metrics for hominin fossils from the Omo, Ethiopia, and the comparative dataset"
+    doi: "10.5061/dryad.vq83bk42m"
+    year: 2025
+    publisher:
+      name: "Dryad"
+    authors:
+      - family-names: "Hlusko"
+        given-names: "Leslea"
+      - family-names: "Guy"
+        given-names: "Franck"
+      - family-names: "Modesto-Mata"
+        given-names: "Mario"
+      - family-names: "Martínez de Pinillos"
+        given-names: "Marina"
+      - family-names: "Towle"
+        given-names: "Ian"
+      - family-names: "Thiebaut"
+        given-names: "Arthur"
+      - family-names: "Boisserie"
+        given-names: "Jean-Renaud"
