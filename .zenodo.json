@@ -2,14 +2,15 @@
   "title": "Omo: Using LDA to assist with taxonomic identification of fossil hominin teeth",
   "creators": [
     {
-      "name": "Hlusko, Leslea J.",
-      "affiliation": "Centro Nacional de Investigación sobre la Evolución Humana (CENIEH)"
-      "orcid": "0000-0003-0189-6390"
+      "name": "Modesto-Mata, Mario",
+      "affiliation": "Centro Nacional de Investigación sobre la Evolución Humana (CENIEH)",
+      "orcid": "0000-0002-5963-1320"
+     
     },
     {
-      "name": "Modesto-Mata, Mario"
-      "affiliation": "Centro Nacional de Investigación sobre la Evolución Humana (CENIEH)"
-      "orcid": "0000-0002-5963-1320"
+       "name": "Hlusko, Leslea J.",
+      "affiliation": "Centro Nacional de Investigación sobre la Evolución Humana (CENIEH)",
+      "orcid": "0000-0003-0189-6390"
     }
   ],
   "description": "R scripts and associated analytical input files for the taxonomic analysis of hominin postcanine teeth from the Usno Formation and the Shungura Formation, Lower Omo Valley, Ethiopia. The scripts implement linear discriminant analysis of dental dimensions, hierarchical cluster analysis of dental morphological traits, and hierarchical cluster analysis of two-dimensional occlusal cusp areas.",
