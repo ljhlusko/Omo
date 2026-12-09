@@ -1,4 +1,4 @@
-cff-version: 1.1.0
+cff-version: 1.1.1
 message: "If you use these R scripts, please cite this repository."
 title: "Omo: Using LDA to assist with taxonomic identification of fossil hominin teeth"
 type: software
@@ -9,9 +9,10 @@ authors:
   - family-names: "Hlusko"
     given-names: "Leslea J."
     orcid: "https://orcid.org/0000-0003-0189-6390"
-version: "1.0.0"
+version: "1.1.1"
 repository-code: "https://github.com/ljhlusko/Omo"
 url: "https://github.com/ljhlusko/Omo"
+license: "CC0-1.0
 abstract: "R scripts and associated analytical input files for the
   taxonomic analysis of hominin postcanine teeth from the
   Usno Formation and the Shungura Formation, Lower Omo
