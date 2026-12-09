@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these R scripts, please cite this repository."
-title: "Omo: Using LDA to assist to taxonomic identifications of fossil hominin teeth"
+title: "Omo: Using LDA to assist with taxonomic identification of fossil hominin teeth"
 type: software
 authors:
   - family-names: "Modesto-Mata"
