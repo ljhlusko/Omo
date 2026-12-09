@@ -13,7 +13,8 @@ version: "1.1.1"
 repository-code: "https://github.com/ljhlusko/Omo"
 url: "https://github.com/ljhlusko/Omo"
 license: "CC0-1.0"
-abstract: "R scripts and associated analytical input files for the
+abstract: >-
+  R scripts and associated analytical input files for the
   taxonomic analysis of hominin postcanine teeth from the
   Usno Formation and the Shungura Formation, Lower Omo
   Valley, Ethiopia. The scripts implement linear discriminant
@@ -21,7 +22,7 @@ abstract: "R scripts and associated analytical input files for the
   of dental morphological traits, and hierarchical cluster
   analysis of two-dimensional occlusal cusp areas.
   The software is provided to facilitate computational
-  reproducibility and reuse."
+  reproducibility and reuse.
 keywords:
   - R
   - paleoanthropology
